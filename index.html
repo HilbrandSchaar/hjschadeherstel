@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HJ Schadeherstel — Auto &amp; motor schade herstellen | Menaam</title>
+<meta name="description" content="HJ Schadeherstel in Menaam. Krassen, deuken en schade aan auto of motor vakkundig hersteld. Ook kunststof onderdelen. Stuur je schadefoto via WhatsApp voor een snelle prijsindicatie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d0e12; --bg2:#111319; --panel:#16181f; --panel-2:#1c1f28;
+  --text:#f3f4f7; --muted:#9aa0ae; --line:rgba(255,255,255,.09);
+  --red:#ff3b30; --blue:#2aa7ff;
+  --spectrum:linear-gradient(90deg,#ff3b30 0%,#ff7a00 26%,#ffcc00 48%,#34c759 72%,#2aa7ff 100%);
+  --glow:0 24px 60px -28px rgba(0,0,0,.8);
+  --r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;font-weight:600;line-height:1.08;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+.eyebrow{font-family:'Space Grotesk';font-size:.76rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);display:inline-flex;align-items:center;gap:.7em}
+.eyebrow::before{content:"";width:24px;height:2px;border-radius:2px;background:var(--spectrum)}
+.section{padding:clamp(60px,8.5vw,108px) 0;scroll-margin-top:74px}
+.section-head{max-width:680px;margin-bottom:clamp(34px,5vw,54px)}
+.section-head h2{font-size:clamp(2rem,4.5vw,3.1rem);margin-top:.7rem}
+.section-head p{margin-top:1rem;color:var(--muted)}
+.grad-text{background:var(--spectrum);-webkit-background-clip:text;background-clip:text;color:transparent}
+.spectrum-bar{height:4px;border-radius:4px;background:var(--spectrum)}
+
+/* wordmark */
+.wm{font-family:'Space Grotesk';font-weight:700;letter-spacing:-.02em;display:inline-flex;align-items:baseline;gap:.18em;line-height:1}
+.wm .hj{color:var(--red)}
+.wm .rest{background:var(--spectrum);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* buttons */
+.btn{font-family:'Space Grotesk';font-weight:600;font-size:.95rem;display:inline-flex;align-items:center;gap:.6em;padding:.92em 1.5em;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:.28s}
+.btn svg{width:19px;height:19px}
+.btn-wa{background:#25d366;color:#06210f}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 14px 30px -12px rgba(37,211,102,.5)}
+.btn-light{background:var(--text);color:#0d0e12}
+.btn-light:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--text)}
+.arrow{transition:transform .3s}.btn:hover .arrow{transform:translateX(3px)}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:60;transition:.35s}
+.nav{display:flex;align-items:center;gap:1.5rem;padding:.85rem 0}
+header.scrolled{background:rgba(13,14,18,.82);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav .wm{font-size:1.32rem;margin-right:auto}
+.menu{display:flex;align-items:center;gap:1.5rem}
+.menu a{font-family:'Space Grotesk';font-weight:500;font-size:.92rem;color:var(--muted);transition:.25s}
+.menu a:hover{color:var(--text)}
+.nav .btn{padding:.6em 1.05em;font-size:.86rem}
+.burger{display:none;background:none;border:0;flex-direction:column;gap:5px;cursor:pointer;padding:6px}
+.burger span{width:24px;height:2px;background:var(--text);border-radius:2px}
+
+/* hero */
+.hero{position:relative;padding:clamp(128px,18vw,190px) 0 clamp(56px,8vw,96px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+   radial-gradient(60% 50% at 78% 18%,rgba(42,167,255,.16),transparent 70%),
+   radial-gradient(50% 50% at 12% 82%,rgba(255,59,48,.14),transparent 70%);z-index:0}
+.hero .wrap{position:relative;z-index:1}
+.hero .eyebrow{margin-bottom:1.3rem}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:700;max-width:16ch}
+.hero h1 .grad-text{display:inline}
+.hero-lead{color:var(--muted);font-size:1.18rem;max-width:48ch;margin-top:1.4rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero-trust{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:2.4rem;align-items:center}
+.hero-trust .stars{color:#ffcc00;font-size:1rem;letter-spacing:2px}
+.hero-trust .t{font-size:.92rem;color:var(--muted)}
+.hero-trust .t b{color:var(--text);font-weight:600}
+.hero-trust .sep{width:1px;height:20px;background:var(--line)}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.svc{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:1.9rem;position:relative;overflow:hidden;transition:.3s}
+.svc::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--spectrum);opacity:.85}
+.svc:hover{transform:translateY(-4px);background:var(--panel-2)}
+.svc .ic{width:50px;height:50px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);display:grid;place-items:center;margin-bottom:1.1rem}
+.svc .ic svg{width:26px;height:26px;color:var(--text)}
+.svc h3{font-size:1.3rem;margin-bottom:.5rem}
+.svc p{color:var(--muted);font-size:.97rem}
+
+/* werkwijze */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;counter-reset:s}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:1.7rem;position:relative}
+.step .n{font-family:'Space Grotesk';font-weight:700;font-size:2.4rem;background:var(--spectrum);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.step h4{font-size:1.12rem;margin:.6rem 0 .4rem}
+.step p{color:var(--muted);font-size:.92rem}
+
+/* trust band */
+.band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band .wrap{display:flex;flex-wrap:wrap;justify-content:space-around;gap:1.6rem;padding:2.4rem 0;text-align:center}
+.stat .big{font-family:'Space Grotesk';font-weight:700;font-size:2.4rem}
+.stat .lab{color:var(--muted);font-size:.86rem;letter-spacing:.04em}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,4vw,52px);align-items:start}
+.cline{display:flex;gap:1rem;align-items:flex-start;padding:1.15rem 0;border-bottom:1px solid var(--line)}
+.cline:first-child{border-top:1px solid var(--line)}
+.cline .ic{flex:0 0 auto;width:42px;height:42px;border-radius:11px;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center}
+.cline .ic svg{width:20px;height:20px;color:var(--text)}
+.cline .k{font-family:'Space Grotesk';font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.cline .v,.cline a.v{font-size:1.1rem;font-weight:600;color:var(--text);display:block}
+.cline a.v:hover{color:#25d366}
+.cta-card{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.8rem,3vw,2.4rem);box-shadow:var(--glow)}
+.cta-card .spectrum-bar{margin-bottom:1.4rem;width:60px}
+.cta-card h3{font-size:1.7rem;margin-bottom:.7rem}
+.cta-card p{color:var(--muted);margin-bottom:1.5rem}
+.cta-card .btn{width:100%;justify-content:center;margin-bottom:.7rem}
+
+/* footer */
+footer{padding:clamp(48px,6vw,68px) 0 2.2rem;border-top:1px solid var(--line);background:var(--bg2)}
+.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.8rem;align-items:flex-start}
+.foot-grid .wm{font-size:1.4rem;margin-bottom:.6rem}
+.foot-brand p{color:var(--muted);font-size:.92rem;max-width:300px}
+.foot-col h5{font-family:'Space Grotesk';font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:.9rem}
+.foot-col a,.foot-col p{display:block;color:var(--muted);font-size:.92rem;margin-bottom:.5rem;transition:.25s}
+.foot-col a:hover{color:var(--text)}
+.foot-bottom{margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
+
+.float-wa{position:fixed;right:16px;bottom:16px;z-index:55;display:none;box-shadow:var(--glow)}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .svc-grid,.steps,.contact-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);padding:.4rem 6vw 1.1rem;box-shadow:0 18px 26px -18px #000}
+  .menu.open{display:flex}
+  .menu a{padding:.7rem 0;width:100%;border-bottom:1px solid var(--line)}
+  .nav>.btn{display:none}
+  .burger{display:flex;margin-left:auto}
+  .float-wa{display:inline-flex}
+}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body id="top">
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#top" class="wm"><span class="hj">HJ</span><span class="rest">schadeherstel</span></a>
+    <nav class="menu" id="menu">
+      <a href="#diensten">Schadeherstel</a>
+      <a href="#werkwijze">Werkwijze</a>
+      <a href="#waarom">Waarom HJ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/31650544636" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9 .9-2.1c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9 .9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+      WhatsApp
+    </a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<a class="btn btn-wa float-wa" href="https://wa.me/31650544636" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9 .9-2.1c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9 .9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+  Schadefoto sturen
+</a>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Auto &amp; motor · Menaam, Fryslân</span>
+    <h1>Krassen, deuken of schade? <span class="grad-text">Wij maken het weer als nieuw.</span></h1>
+    <p class="hero-lead">Schadeherstel voor auto's én motoren. Van een vervelende kras tot een flinke deuk — vakkundig hersteld, ook kunststof onderdelen van je motor.</p>
+    <div class="hero-cta">
+      <a class="btn btn-wa" href="https://wa.me/31650544636" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9 .9-2.1c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9 .9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+        Stuur je schadefoto
+      </a>
+      <a class="btn btn-ghost" href="tel:+31650544636">Bel 06 - 50544636 <span class="arrow">→</span></a>
+    </div>
+    <div class="hero-trust">
+      <div><span class="stars">★★★★★</span></div>
+      <div class="t"><b>100% aanbevolen</b> · 13 beoordelingen</div>
+      <span class="sep"></span>
+      <div class="t">Persoonlijk &amp; betrouwbaar</div>
+    </div>
+  </div>
+</section>
+
+<!-- DIENSTEN -->
+<section class="section" id="diensten">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Schadeherstel</span>
+      <h2>Voor auto én motor</h2>
+      <p>Of het nu om vier wielen of twee gaat — schade is schade, en die los ik netjes voor je op.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2v-3.3a2 2 0 0 0-1.5-1.9L17 11s-1.3-1.5-2.2-2.4a2 2 0 0 0-1.5-.6H6a2 2 0 0 0-1.8 1.1L3 11a4 4 0 0 0-1 2.6V17h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+        <h3>Auto schadeherstel</h3>
+        <p>Krassen, deuken, lakschade en parkeerschade. Vakkundig hersteld zodat je auto er weer strak bij staat.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17" r="3.5"/><circle cx="18.5" cy="17" r="3.5"/><path d="M5.5 17 9 9h4l2.5 5M9 9H7m8.5 8L13 9m2-1h3l1 3"/></svg></div>
+        <h3>Motor schadeherstel</h3>
+        <p>Van valschade tot krassen op tank en kappen. Ik breng je motor weer in topconditie.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4l6 6-9 9-6 1 1-6 8-8z"/><path d="M12 6l6 6"/></svg></div>
+        <h3>Kunststof reparatie</h3>
+        <p>Ook voor motoren met kunststof onderdelen. Gebroken of beschadigd kunststof wordt herstelt in plaats van duur vervangen.</p>
+      </div>
+      <div class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.5 2.5M16.5 16.5 19 19M19 5l-2.5 2.5M7.5 16.5 5 19"/><circle cx="12" cy="12" r="3.2"/></svg></div>
+        <h3>Klein leed, snel verholpen</h3>
+        <p>Een steenslag, een lichte kras of een kleine deuk? Vaak snel en voordelig op te lossen — vraag het gerust.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WERKWIJZE -->
+<section class="section" id="werkwijze" style="background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Zo werkt het</span>
+      <h2>In een paar stappen weer schadevrij</h2>
+      <p>Geen gedoe. Een foto van je schade is genoeg om te beginnen.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="n">1</div><h4>Stuur een foto</h4><p>App een foto van de schade via WhatsApp. Auto of motor, maakt niet uit.</p></div>
+      <div class="step reveal"><div class="n">2</div><h4>Prijsindicatie</h4><p>Je krijgt snel een eerlijke inschatting van de kosten en de aanpak.</p></div>
+      <div class="step reveal"><div class="n">3</div><h4>Inplannen</h4><p>We plannen een moment dat jou uitkomt om het werk uit te voeren.</p></div>
+      <div class="step reveal"><div class="n">4</div><h4>Als nieuw terug</h4><p>Je rijdt weer weg met een herstelde auto of motor. Klaar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- WAAROM -->
+<section class="section" id="waarom">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Waarom HJ Schadeherstel</span>
+      <h2>Vakwerk waar mensen blij van worden</h2>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <div class="stat reveal"><div class="big grad-text">100%</div><div class="lab">aanbevolen op Facebook</div></div>
+      <div class="stat reveal"><div class="big grad-text">13</div><div class="lab">beoordelingen</div></div>
+      <div class="stat reveal"><div class="big grad-text">2-in-1</div><div class="lab">auto én motor</div></div>
+      <div class="stat reveal"><div class="big grad-text">Menaam</div><div class="lab">lokaal in Fryslân</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Contact</span>
+      <h2>Schade? Laat het me weten</h2>
+      <p>Het snelst gaat het via WhatsApp met een foto erbij. Bellen of mailen mag natuurlijk ook.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <a class="cline" href="https://wa.me/31650544636" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9 .9-2.1c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9 .9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg></span>
+          <span><span class="k">WhatsApp</span><span class="v">06 - 50544636</span></span>
+        </a>
+        <a class="cline" href="tel:+31650544636">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <span><span class="k">Telefoon</span><span class="v">06 - 50544636</span></span>
+        </a>
+        <a class="cline" href="mailto:info@hjschadeherstel.nl">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7L22 6"/></svg></span>
+          <span><span class="k">E-mail</span><span class="v">info@hjschadeherstel.nl</span></span>
+        </a>
+        <a class="cline" href="https://maps.google.com/?q=Sibrandus+Leostrjitte+9+9036+PB+Menaam" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <span><span class="k">Adres</span><span class="v" style="font-weight:500;font-size:1rem">Sibrandus Leostrjitte 9<br>9036 PB Menaam</span></span>
+        </a>
+      </div>
+      <aside class="cta-card reveal">
+        <div class="spectrum-bar"></div>
+        <h3>Even snel een prijs weten?</h3>
+        <p>Maak een foto van de schade en stuur 'm via WhatsApp. Je krijgt zo snel mogelijk een eerlijke inschatting — vrijblijvend.</p>
+        <a class="btn btn-wa" href="https://wa.me/31650544636" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9 .9-2.1c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.7-.9c.2-.2.4-.2.6-.1l1.9 .9c.2.1.4.2.4.3.1.1.1.6-.1 1.2Z"/></svg>
+          Schadefoto sturen
+        </a>
+        <a class="btn btn-light" href="tel:+31650544636">Of bel direct</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="wm"><span class="hj">HJ</span><span class="rest">schadeherstel</span></div>
+        <p>Schadeherstel voor auto's en motoren in Menaam. Krassen, deuken en kunststof — vakkundig hersteld.</p>
+      </div>
+      <div class="foot-col">
+        <h5>Schadeherstel</h5>
+        <a href="#diensten">Auto</a>
+        <a href="#diensten">Motor</a>
+        <a href="#diensten">Kunststof reparatie</a>
+        <a href="#werkwijze">Werkwijze</a>
+      </div>
+      <div class="foot-col">
+        <h5>Contact</h5>
+        <a href="https://wa.me/31650544636" target="_blank" rel="noopener">WhatsApp 06 - 50544636</a>
+        <a href="tel:+31650544636">Bellen</a>
+        <a href="mailto:info@hjschadeherstel.nl">info@hjschadeherstel.nl</a>
+        <p>Sibrandus Leostrjitte 9<br>9036 PB Menaam</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> HJ Schadeherstel · Menaam</span>
+      <span>Auto &amp; motor schadeherstel</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var hdr=document.getElementById('hdr');
+  var onScroll=function(){hdr.classList.toggle('scrolled',window.scrollY>20)};
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){menu.classList.toggle('open')});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A')menu.classList.remove('open')});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
